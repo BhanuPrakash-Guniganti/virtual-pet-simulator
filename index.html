@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual Pet Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Virtual Pet</h1>
+    <img id="pet" src="pet.png" alt="Your Pet" />
+    <div id="stats">
+        <p>Hunger: <span id="hunger">50</span></p>
+        <p>Happiness: <span id="happiness">50</span></p>
+        <p>Energy: <span id="energy">50</span></p>
+    </div>
+    <button onclick="feedPet()">Feed</button>
+    <button onclick="playPet()">Play</button>
+    <button onclick="sleepPet()">Sleep</button>
+    <script src="script.js"></script>
+</body>
+</html>
